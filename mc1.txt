@@ -1,4 +1,0 @@
-it is a text file in format
-it shows up error as an merge conflict 
-it does not appeared
-and it is modified in release too 
